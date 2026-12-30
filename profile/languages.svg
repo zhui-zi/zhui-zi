@@ -19,21 +19,21 @@
 <text class="title" x="51" y="34">Most Used Languages</text>
 <clipPath id="bar"><rect x="22" y="55" width="338" height="13" rx="6.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="22.00" y="55" width="131.39" height="13" fill="#7355dd"/>
-<rect x="155.39" y="55" width="82.10" height="13" fill="#e34c26"/>
-<rect x="239.49" y="55" width="33.22" height="13" fill="#f1e05a"/>
-<rect x="274.71" y="55" width="24.23" height="13" fill="#3572A5"/>
-<rect x="300.94" y="55" width="15.70" height="13" fill="#dea584"/>
-<rect x="318.64" y="55" width="13.13" height="13" fill="#663399"/>
-<rect x="333.77" y="55" width="12.12" height="13" fill="#f34b7d"/>
-<rect x="347.89" y="55" width="12.11" height="13" fill="#8c959f"/>
+<rect x="22.00" y="55" width="160.73" height="13" fill="#7355dd"/>
+<rect x="184.73" y="55" width="69.40" height="13" fill="#e34c26"/>
+<rect x="256.13" y="55" width="28.08" height="13" fill="#f1e05a"/>
+<rect x="286.22" y="55" width="20.48" height="13" fill="#3572A5"/>
+<rect x="308.70" y="55" width="13.27" height="13" fill="#dea584"/>
+<rect x="323.97" y="55" width="11.10" height="13" fill="#663399"/>
+<rect x="337.07" y="55" width="10.24" height="13" fill="#f34b7d"/>
+<rect x="349.31" y="55" width="10.69" height="13" fill="#8c959f"/>
 </g>
-<circle cx="27" cy="95" r="5" fill="#7355dd"/><text x="40" y="100">C#</text><text class="muted" x="177" y="100" text-anchor="end">40.6%</text>
-<circle cx="27" cy="123" r="5" fill="#e34c26"/><text x="40" y="128">HTML</text><text class="muted" x="177" y="128" text-anchor="end">25.3%</text>
-<circle cx="27" cy="151" r="5" fill="#f1e05a"/><text x="40" y="156">JavaScript</text><text class="muted" x="177" y="156" text-anchor="end">10.3%</text>
-<circle cx="27" cy="179" r="5" fill="#3572A5"/><text x="40" y="184">Python</text><text class="muted" x="177" y="184" text-anchor="end">7.5%</text>
-<circle cx="210" cy="95" r="5" fill="#dea584"/><text x="223" y="100">Rust</text><text class="muted" x="360" y="100" text-anchor="end">4.8%</text>
-<circle cx="210" cy="123" r="5" fill="#663399"/><text x="223" y="128">CSS</text><text class="muted" x="360" y="128" text-anchor="end">4.1%</text>
-<circle cx="210" cy="151" r="5" fill="#f34b7d"/><text x="223" y="156">C++</text><text class="muted" x="360" y="156" text-anchor="end">3.7%</text>
-<circle cx="210" cy="179" r="5" fill="#8c959f"/><text x="223" y="184">Other</text><text class="muted" x="360" y="184" text-anchor="end">3.7%</text>
+<circle cx="27" cy="95" r="5" fill="#7355dd"/><text x="40" y="100">C#</text><text class="muted" x="177" y="100" text-anchor="end">49.6%</text>
+<circle cx="27" cy="123" r="5" fill="#e34c26"/><text x="40" y="128">HTML</text><text class="muted" x="177" y="128" text-anchor="end">21.4%</text>
+<circle cx="27" cy="151" r="5" fill="#f1e05a"/><text x="40" y="156">JavaScript</text><text class="muted" x="177" y="156" text-anchor="end">8.7%</text>
+<circle cx="27" cy="179" r="5" fill="#3572A5"/><text x="40" y="184">Python</text><text class="muted" x="177" y="184" text-anchor="end">6.3%</text>
+<circle cx="210" cy="95" r="5" fill="#dea584"/><text x="223" y="100">Rust</text><text class="muted" x="360" y="100" text-anchor="end">4.1%</text>
+<circle cx="210" cy="123" r="5" fill="#663399"/><text x="223" y="128">CSS</text><text class="muted" x="360" y="128" text-anchor="end">3.4%</text>
+<circle cx="210" cy="151" r="5" fill="#f34b7d"/><text x="223" y="156">C++</text><text class="muted" x="360" y="156" text-anchor="end">3.2%</text>
+<circle cx="210" cy="179" r="5" fill="#8c959f"/><text x="223" y="184">Other</text><text class="muted" x="360" y="184" text-anchor="end">3.3%</text>
 </svg>
